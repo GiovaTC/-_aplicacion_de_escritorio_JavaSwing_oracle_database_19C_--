@@ -19,5 +19,17 @@ public class ConexionOracle {
     public static Connection obtenerConexion() throws SQLException
     {
         return DriverManager.getConnection(DB_URL, DB_USER, DB_PASSWORD);
-    }   
-}
+    }
+
+    public static boolean probarConexion()
+    {
+        try (Connection connection = obtenerConexion())
+        {
+            return connection.isValid(5);
+        } catch (SQLException e)
+        {
+            System.err.println("ERROR de conexion ORACLE: " + e.getMessage());
+            return false;
+        }
+    }
+}   
