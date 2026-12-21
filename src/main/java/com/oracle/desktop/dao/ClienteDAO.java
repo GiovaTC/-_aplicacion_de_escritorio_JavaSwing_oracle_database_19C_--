@@ -66,8 +66,25 @@ public class ClienteDAO {
         }
     }
 
+    public void eliminar(int id) throws SQLException
+    {
+        String sql = "DELETE FROM CLIENTES_X WHERE ID = ?";
+
+        try (Connection cn = ConexionOracle.obtenerConexion();
+             PreparedStatement ps = cn.prepareStatement(sql))
+        {
+            ps.setInt(1, id);
+            int filas = ps.executeUpdate();
+
+            if (filas == 0)
+            {
+                throw new SQLException("NO existe un cliente con ese ID!");
+            }
+        }
+    }   
+
     private Cliente mapearCliente(ResultSet rs) {
-        return null;    
+        return null;
     }
 
     private void asignarParametros(PreparedStatement ps, Cliente cliente) {
