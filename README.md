@@ -2,6 +2,8 @@
 
 <img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/004e3e1d-2ad7-454d-8c67-8f8e0668d649" />
 
+<img width="2553" height="1075" alt="image" src="https://github.com/user-attachments/assets/8471a65b-3bb1-4196-b40f-a2481f3732be" />
+  
 ```
 
 Aplicacion de escritorio Java Swing + Oracle Database 19c:
