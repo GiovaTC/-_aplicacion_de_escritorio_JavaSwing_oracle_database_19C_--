@@ -32,4 +32,4 @@ public class ConexionOracle {
             return false;
         }
     }
-}   
+}
