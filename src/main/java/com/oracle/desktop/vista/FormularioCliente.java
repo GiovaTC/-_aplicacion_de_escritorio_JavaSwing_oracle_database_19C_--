@@ -238,5 +238,5 @@ public class FormularioCliente extends JFrame
     private void mostrarError(String mensaje) {
         JOptionPane.showMessageDialog(this, mensaje,
                 "Error", JOptionPane.ERROR_MESSAGE);
-    }   
+    }
 }
