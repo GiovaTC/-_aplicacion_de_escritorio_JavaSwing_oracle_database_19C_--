@@ -81,12 +81,28 @@ public class ClienteDAO {
                 throw new SQLException("NO existe un cliente con ese ID!");
             }
         }
-    }   
-
-    private Cliente mapearCliente(ResultSet rs) {
-        return null;
     }
 
-    private void asignarParametros(PreparedStatement ps, Cliente cliente) {
+    private void asignarParametros(PreparedStatement ps, Cliente cliente) throws SQLException
+    {
+        ps.setString(1, cliente.getIdentificacion());
+        ps.setString(2, cliente.getNombre());
+        ps.setString(3, cliente.getApellido());
+        ps.setString(4, cliente.getCorreo());
+        ps.setString(5, cliente.getTelefono());
+        ps.setString(6, cliente.getDireccion());
+    }
+
+    private Cliente mapearCliente(ResultSet rs) throws SQLException
+    {
+        return new Cliente(
+                rs.getInt("ID"),
+                rs.getString("IDENTIFICACION"),
+                rs.getString("NOMBRE"),
+                rs.getString("APELLIDO"),
+                rs.getString("CORREO"),
+                rs.getString("TELEFONO"),
+                rs.getString("DIRECCION")
+        );
     }
 }
