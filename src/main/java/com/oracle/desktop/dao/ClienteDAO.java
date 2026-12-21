@@ -27,7 +27,7 @@ public class ClienteDAO {
     public List<Cliente> listar() throws SQLException
     {
         String sql = """
-                SELECT ID, IDENTIFICACION, MOMBRE, APELLIDO, CORREO, TELEFONO, DIRECCION
+                SELECT ID, IDENTIFICACION, NOMBRE, APELLIDO, CORREO, TELEFONO, DIRECCION
                 FROM CLIENTES_X ORDER BY ID
                 """;
 

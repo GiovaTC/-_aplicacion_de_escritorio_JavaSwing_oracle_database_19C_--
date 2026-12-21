@@ -21,5 +21,5 @@ public class Main {
 
             new FormularioCliente().setVisible(true);
         });
-    }   
+    }
 }
